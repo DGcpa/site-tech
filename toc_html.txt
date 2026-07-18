@@ -1,0 +1,10 @@
+        <nav class="indice" aria-label="Ir direto para um produto">
+            <p class="indice-titulo">Ir direto para:</p>
+            <ul>
+                <li><a href="#poco-x8-pro">1. Poco X8 Pro 512GB</a></li>
+                <li><a href="#poco-x7-pro">2. Poco X7 Pro 5G 12GB RAM</a></li>
+                <li><a href="#galaxy-a36">3. Samsung Galaxy A36 5G 256GB 8GB RAM</a></li>
+                <li><a href="#edge-60-fusion">4. Motorola Edge 60 Fusion 5G</a></li>
+                <li><a href="#redmi-note-15-pro">5. Redmi Note 15 Pro 5G</a></li>
+            </ul>
+        </nav>

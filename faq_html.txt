@@ -1,0 +1,16 @@
+        <div class="pergunta">
+            <h3>Qual é o melhor smartphone da lista?</h3>
+            <p>O Poco X8 Pro é a melhor escolha para quem busca o máximo desempenho. Ele possui um dos conjuntos mais potentes da categoria.</p>
+        </div>
+        <div class="pergunta">
+            <h3>Qual smartphone tem o melhor custo-benefício?</h3>
+            <p>O Redmi Note 15 Pro é uma excelente opção para quem procura muitos recursos, boa câmera e bateria grande sem gastar tanto.</p>
+        </div>
+        <div class="pergunta">
+            <h3>Samsung Galaxy A36 vale a pena?</h3>
+            <p>Sim. É uma ótima escolha para quem prefere a marca Samsung, valoriza atualizações e quer uma experiência de uso mais tradicional.</p>
+        </div>
+        <div class="pergunta">
+            <h3>Qual é o melhor celular para jogos?</h3>
+            <p>Os modelos Poco X8 Pro e Poco X7 Pro são os mais indicados para jogos devido ao desempenho dos seus processadores.</p>
+        </div>

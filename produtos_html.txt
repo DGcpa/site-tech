@@ -1,0 +1,290 @@
+
+        <!-- SMARTPHONE 1 -->
+        <article class="produto" id="poco-x8-pro" itemscope itemtype="https://schema.org/Product">
+            <meta itemprop="name" content="Poco X8 Pro 512GB">
+            <div class="topo-card">
+                <div class="posicao">🥇 1º Lugar</div>
+                <span class="etiqueta potente">🚀 Mais Potente</span>
+            </div>
+
+            <h3>Poco X8 Pro 512GB</h3>
+
+            <div class="nota" itemprop="review" itemscope itemtype="https://schema.org/Review">
+                <meta itemprop="reviewRating" content="9.8">
+                <span class="estrelas" aria-label="Nota 9,8/10">⭐⭐⭐⭐⭐</span>
+                <strong>9,8/10</strong>
+            </div>
+
+            <img src="imagens/pocox8pro.jpg" alt="Poco X8 Pro 512GB" width="600" height="600" loading="eager" fetchpriority="high" itemprop="image">
+
+            <div class="cta-topo">
+                <a href="https://meli.la/2n6qkMY" target="_blank" rel="sponsored noopener noreferrer" class="botao " aria-label="Ver preço atualizado no Mercado Livre">🛒 Ver preço atualizado</a>
+            </div>
+
+            <div class="informacoes">
+                <h4>Por que recomendamos?</h4>
+                <p>O Poco X8 Pro é uma das melhores opções para quem procura um smartphone de alto desempenho sem precisar investir em um modelo topo de linha. Equipado com o processador MediaTek Dimensity 8500-Ultra, ele entrega excelente desempenho em praticamente qualquer situação, desde o uso diário até jogos exigentes e multitarefa pesada.</p>
+                <p>Outro grande destaque é a tela AMOLED de 120 Hz, que oferece cores vibrantes, excelente nível de brilho e uma navegação extremamente fluida. Assistir vídeos, navegar nas redes sociais ou jogar torna-se uma experiência muito agradável. A bateria de 6.500 mAh também merece destaque, pois proporciona autonomia suficiente para um dia inteiro de uso intenso, enquanto o carregamento rápido de 100 W reduz significativamente o tempo de espera na tomada.</p>
+                <p>Embora o conjunto de câmeras seja competente para fotos e vídeos do dia a dia, o foco principal deste modelo está no desempenho. Se sua prioridade é fotografia profissional, existem concorrentes que entregam resultados um pouco melhores nessa categoria. Em compensação, poucos aparelhos oferecem tanta potência pelo mesmo preço.</p>
+                <p>De forma geral, o Poco X8 Pro é uma excelente escolha para quem busca velocidade, ótima tela, bateria de longa duração e muitos anos de desempenho consistente. É um smartphone especialmente indicado para gamers, usuários exigentes e pessoas que desejam um aparelho preparado para acompanhar as próximas atualizações do Android.</p>
+
+                <h4>Pontos fortes</h4>
+                <ul>
+                    <li>✅ Processador MediaTek Dimensity 8500-Ultra</li>
+                    <li>✅ Tela AMOLED de 120 Hz</li>
+                    <li>✅ Bateria de 6.500 mAh</li>
+                    <li>✅ Carregamento rápido de 100 W</li>
+                </ul>
+
+                <h4>Pontos fracos</h4>
+                <ul class="negativos">
+                    <li>❌ Pode ser mais caro que concorrentes</li>
+                    <li>❌ Foco maior em desempenho do que em câmera</li>
+                </ul>
+
+                <h4>Indicado para:</h4>
+                <p class="indicado">💰 Ideal para gamers e usuários que buscam máxima performance e velocidade sem travamentos.</p>
+
+                <div class="preco">
+                    <span>Preço sujeito a alteração</span>
+                    <strong>🔥 Confira o valor atualizado</strong>
+                    <p class="aviso-preco">✔ Promoções podem estar disponíveis hoje.</p>
+                </div>
+
+                <a href="https://meli.la/2n6qkMY" target="_blank" rel="sponsored noopener noreferrer" class="botao " aria-label="Ver preço atualizado no Mercado Livre">🛒 Ver preço no Mercado Livre</a>
+                <p class="seguranca">🔒 Você será redirecionado para o site oficial do Mercado Livre.</p>
+            </div>
+        </article>
+
+        <!-- SMARTPHONE 2 -->
+        <article class="produto" id="poco-x7-pro" itemscope itemtype="https://schema.org/Product">
+            <meta itemprop="name" content="Poco X7 Pro 5G 12GB RAM">
+            <div class="topo-card">
+                <div class="posicao">🥈 2º Lugar</div>
+                <span class="etiqueta alternativa">⭐ Ótima Alternativa</span>
+            </div>
+
+            <h3>Poco X7 Pro 5G 12GB RAM</h3>
+
+            <div class="nota" itemprop="review" itemscope itemtype="https://schema.org/Review">
+                <meta itemprop="reviewRating" content="9.6">
+                <span class="estrelas" aria-label="Nota 9,6/10">⭐⭐⭐⭐⭐</span>
+                <strong>9,6/10</strong>
+            </div>
+
+            <img src="imagens/pox7pro.jpg" alt="Poco X7 Pro 5G" width="600" height="600" loading="lazy" itemprop="image">
+
+            <div class="cta-topo">
+                <a href="https://meli.la/1jCrAnY" target="_blank" rel="sponsored noopener noreferrer" class="botao " aria-label="Ver preço atualizado no Mercado Livre">🛒 Ver preço atualizado</a>
+            </div>
+
+            <div class="informacoes">
+                <h4>Por que recomendamos?</h4>
+                <p>O Poco X7 Pro é uma excelente opção para quem procura um smartphone moderno, rápido e com ótimo custo-benefício. Equipado com o processador MediaTek Dimensity 8400-Ultra, ele entrega desempenho de sobra para o uso diário, jogos, redes sociais e multitarefa, mantendo boa fluidez mesmo com vários aplicativos abertos ao mesmo tempo.</p>
+                <p>A tela AMOLED de 120 Hz é um dos grandes destaques do aparelho, oferecendo imagens nítidas, cores vibrantes e uma experiência muito mais agradável para assistir vídeos, navegar na internet ou jogar. Outro ponto forte é a bateria de 6.000 mAh, que proporciona excelente autonomia e permite utilizar o smartphone durante um dia inteiro sem preocupações. Quando chega a hora de recarregar, a tecnologia de carregamento rápido de 90 W reduz bastante o tempo na tomada.</p>
+                <p>Além do ótimo desempenho, o Poco X7 Pro também oferece certificação IP68, garantindo maior resistência à água e poeira, um recurso normalmente encontrado em aparelhos mais caros. O conjunto de câmeras entrega boas fotos em ambientes bem iluminados e resultados satisfatórios para a maioria dos usuários, embora não seja seu principal diferencial.</p>
+                <p>No geral, o Poco X7 Pro é uma escolha muito equilibrada para quem deseja um smartphone potente, com excelente tela, bateria de longa duração e recursos modernos, sem precisar investir em um modelo topo de linha. É especialmente indicado para usuários que buscam desempenho, durabilidade e um dos melhores custos-benefício da categoria.</p>
+
+                <h4>Pontos fortes</h4>
+                <ul>
+                    <li>✅ Processador MediaTek Dimensity 8400-Ultra</li>
+                    <li>✅ Tela AMOLED de 120 Hz com excelente qualidade</li>
+                    <li>✅ Bateria de 6.000 mAh</li>
+                    <li>✅ Carregamento rápido de 90 W</li>
+                    <li>✅ Certificação IP68 contra água e poeira</li>
+                </ul>
+
+                <h4>Pontos fracos</h4>
+                <ul class="negativos">
+                    <li>❌ Câmeras não são o principal destaque</li>
+                    <li>❌ Interface pode não agradar todos os usuários</li>
+                </ul>
+
+                <h4>Indicado para:</h4>
+                <p class="indicado">💰 É uma excelente opção para quem procura um smartphone moderno, rápido e com ótimo custo-benefício.</p>
+
+                <div class="preco">
+                    <span>Preço sujeito a alteração</span>
+                    <strong>🔥 Confira o valor atualizado</strong>
+                    <p class="aviso-preco">✔ Promoções podem estar disponíveis hoje.</p>
+                </div>
+
+                <a href="https://meli.la/1jCrAnY" target="_blank" rel="sponsored noopener noreferrer" class="botao " aria-label="Ver preço atualizado no Mercado Livre">🛒 Ver preço no Mercado Livre</a>
+                <p class="seguranca">🔒 Você será redirecionado para o site oficial do Mercado Livre.</p>
+            </div>
+        </article>
+
+        <!-- SMARTPHONE 3 -->
+        <article class="produto" id="galaxy-a36" itemscope itemtype="https://schema.org/Product">
+            <meta itemprop="name" content="Samsung Galaxy A36 5G 256GB 8GB RAM">
+            <div class="topo-card">
+                <div class="posicao">🥉 3º Lugar</div>
+                <span class="etiqueta vendido">🔥 Mais Vendido</span>
+            </div>
+
+            <h3>Samsung Galaxy A36 5G 256GB 8GB RAM</h3>
+
+            <div class="nota" itemprop="review" itemscope itemtype="https://schema.org/Review">
+                <meta itemprop="reviewRating" content="9.4">
+                <span class="estrelas" aria-label="Nota 9,4/10">⭐⭐⭐⭐⭐</span>
+                <strong>9,4/10</strong>
+            </div>
+
+            <img src="imagens/galaxya36.jpg" alt="Samsung Galaxy A36 5G" width="600" height="600" loading="lazy" itemprop="image">
+
+            <div class="cta-topo">
+                <a href="https://meli.la/1t79HDr" target="_blank" rel="sponsored noopener noreferrer" class="botao " aria-label="Ver preço atualizado no Mercado Livre">🛒 Ver preço atualizado</a>
+            </div>
+
+            <div class="informacoes">
+                <h4>Por que recomendamos?</h4>
+                <p>O Samsung Galaxy A36 5G é uma excelente opção para quem procura um smartphone equilibrado, confiável e preparado para vários anos de uso. Equipado com o processador Snapdragon 6 Gen 3 e 8 GB de memória RAM, ele oferece ótimo desempenho para redes sociais, vídeos, estudos, trabalho e até jogos, mantendo uma experiência fluida no dia a dia.</p>
+                <p>Sua tela Super AMOLED de 6,7 polegadas com taxa de atualização de 120 Hz é um dos grandes destaques do aparelho, proporcionando cores vibrantes, excelente nível de brilho e ótima visibilidade mesmo em ambientes externos. A câmera principal de 50 MP registra fotos com boa definição e grava vídeos em 4K, entregando resultados muito satisfatórios para quem gosta de registrar momentos do dia a dia.</p>
+                <p>Outro ponto forte é a política de atualizações da Samsung, que costuma oferecer vários anos de suporte ao Android e atualizações de segurança, aumentando a vida útil do aparelho. Além disso, a certificação IP67 garante proteção contra água e poeira, oferecendo mais tranquilidade durante o uso.</p>
+                <p>De forma geral, o Galaxy A36 5G é uma excelente escolha para quem valoriza uma boa experiência de uso, tela de alta qualidade, câmeras competentes e a confiabilidade da Samsung. É especialmente indicado para usuários que desejam um smartphone completo, durável e com ótimo custo-benefício para o uso diário.</p>
+
+                <h4>Pontos fortes</h4>
+                <ul>
+                    <li>✅ Tela Super AMOLED de 6,7 polegadas</li>
+                    <li>✅ Taxa de atualização de 120 Hz</li>
+                    <li>✅ Câmera principal de 50 MP</li>
+                    <li>✅ Gravação de vídeos em 4K</li>
+                    <li>✅ Certificação IP67 contra água e poeira</li>
+                    <li>✅ Longo suporte de atualizações Samsung</li>
+                </ul>
+
+                <h4>Pontos fracos</h4>
+                <ul class="negativos">
+                    <li>❌ Desempenho inferior aos modelos Poco para jogos</li>
+                    <li>❌ Carregamento mais lento que concorrentes chineses</li>
+                </ul>
+
+                <h4>Indicado para:</h4>
+                <p class="indicado">💰 Ideal opção para quem procura um smartphone equilibrado, confiável e preparado para vários anos de uso.</p>
+
+                <div class="preco">
+                    <span>Preço sujeito a alteração</span>
+                    <strong>🔥 Confira o valor atualizado</strong>
+                    <p class="aviso-preco">✔ Promoções podem estar disponíveis hoje.</p>
+                </div>
+
+                <a href="https://meli.la/1t79HDr" target="_blank" rel="sponsored noopener noreferrer" class="botao " aria-label="Ver preço atualizado no Mercado Livre">🛒 Ver preço no Mercado Livre</a>
+                <p class="seguranca">🔒 Você será redirecionado para o site oficial do Mercado Livre.</p>
+            </div>
+        </article>
+
+        <!-- SMARTPHONE 4 -->
+        <article class="produto" id="edge-60-fusion" itemscope itemtype="https://schema.org/Product">
+            <meta itemprop="name" content="Motorola Edge 60 Fusion 5G">
+            <div class="topo-card">
+                <div class="posicao">⭐ 4º Lugar</div>
+                <span class="etiqueta opcao">👍 Boa Opção</span>
+            </div>
+
+            <h3>Motorola Edge 60 Fusion 5G</h3>
+
+            <div class="nota" itemprop="review" itemscope itemtype="https://schema.org/Review">
+                <meta itemprop="reviewRating" content="9.2">
+                <span class="estrelas" aria-label="Nota 9,2/10">⭐⭐⭐⭐☆</span>
+                <strong>9,2/10</strong>
+            </div>
+
+            <img src="imagens/edge60fusion.jpg" alt="Motorola Edge 60 Fusion 5G" width="600" height="600" loading="lazy" itemprop="image">
+
+            <div class="cta-topo">
+                <a href="https://meli.la/2eu3bb8" target="_blank" rel="sponsored noopener noreferrer" class="botao " aria-label="Ver preço atualizado no Mercado Livre">🛒 Ver preço atualizado</a>
+            </div>
+
+            <div class="informacoes">
+                <h4>Por que recomendamos?</h4>
+                <p>O Motorola Edge 60 Fusion 5G é uma excelente escolha para quem procura um smartphone elegante, moderno e com uma experiência de uso premium. Seu acabamento sofisticado, aliado à tela OLED de alta qualidade, transmite a sensação de estar utilizando um aparelho de categoria superior, oferecendo excelente conforto tanto para assistir vídeos quanto para navegar nas redes sociais ou trabalhar.</p>
+                <p>Equipado com o processador MediaTek Dimensity 7300, o Edge 60 Fusion entrega desempenho suficiente para o uso diário, multitarefa e até jogos, mantendo boa fluidez graças aos seus 8 GB de memória RAM e à tela com taxa de atualização de 120 Hz. A bateria de longa duração permite utilizar o aparelho durante todo o dia com tranquilidade, enquanto o carregamento rápido reduz significativamente o tempo necessário para recarregá-lo.</p>
+                <p>Outro destaque importante é o conjunto de câmeras, que registra fotos de ótima qualidade em diferentes condições de iluminação e grava vídeos com excelente estabilidade. Além disso, a Motorola oferece uma interface Android praticamente pura, sem excesso de aplicativos pré-instalados, proporcionando uma experiência mais leve, rápida e intuitiva.</p>
+                <p>No geral, o Motorola Edge 60 Fusion é uma ótima opção para quem valoriza design, qualidade de tela, câmeras competentes e uma experiência de uso agradável. É especialmente indicado para usuários que desejam um smartphone equilibrado, bonito e confiável para o dia a dia, sem abrir mão de desempenho e recursos modernos.</p>
+
+                <h4>Pontos fortes</h4>
+                <ul>
+                    <li>✅ Tela OLED de alta qualidade</li>
+                    <li>✅ Design fino e acabamento premium</li>
+                    <li>✅ Boa experiência de software</li>
+                    <li>✅ Câmeras equilibradas</li>
+                    <li>✅ Carregamento rápido</li>
+                </ul>
+
+                <h4>Pontos fracos</h4>
+                <ul class="negativos">
+                    <li>❌ Não é o mais indicado para jogos pesados</li>
+                    <li>❌ Concorrentes oferecem mais desempenho pelo mesmo preço</li>
+                </ul>
+
+                <h4>Indicado para:</h4>
+                <p class="indicado">💰 Indicado para quem busca um smartphone elegante, moderno e com uma experiência de uso premium.</p>
+
+                <div class="preco">
+                    <span>Preço sujeito a alteração</span>
+                    <strong>🔥 Confira o valor atualizado</strong>
+                    <p class="aviso-preco">✔ Promoções podem estar disponíveis hoje.</p>
+                </div>
+
+                <a href="https://meli.la/2eu3bb8" target="_blank" rel="sponsored noopener noreferrer" class="botao " aria-label="Ver preço atualizado no Mercado Livre">🛒 Ver preço no Mercado Livre</a>
+                <p class="seguranca">🔒 Você será redirecionado para o site oficial do Mercado Livre.</p>
+            </div>
+        </article>
+
+        <!-- SMARTPHONE 5 -->
+        <article class="produto" id="redmi-note-15-pro" itemscope itemtype="https://schema.org/Product">
+            <meta itemprop="name" content="Redmi Note 15 Pro 5G">
+            <div class="topo-card">
+                <div class="posicao">🏆 5º Lugar</div>
+                <span class="etiqueta custo">💰 Melhor Custo-Benefício</span>
+            </div>
+
+            <h3>Redmi Note 15 Pro 5G</h3>
+
+            <div class="nota" itemprop="review" itemscope itemtype="https://schema.org/Review">
+                <meta itemprop="reviewRating" content="9.3">
+                <span class="estrelas" aria-label="Nota 9,3/10">⭐⭐⭐⭐⭐</span>
+                <strong>9,3/10</strong>
+            </div>
+
+            <img src="imagens/note15pro.jpg" alt="Redmi Note 15 Pro 5G" width="600" height="600" loading="lazy" itemprop="image">
+
+            <div class="cta-topo">
+                <a href="https://meli.la/2qR9gRN" target="_blank" rel="sponsored noopener noreferrer" class="botao " aria-label="Ver preço atualizado no Mercado Livre">🛒 Ver preço atualizado</a>
+            </div>
+
+            <div class="informacoes">
+                <h4>Por que recomendamos?</h4>
+                <p>O Redmi Note 15 Pro 5G é uma excelente escolha para quem deseja um smartphone completo, moderno e com ótimo custo-benefício. Ele reúne recursos normalmente encontrados em aparelhos mais caros, oferecendo uma combinação muito equilibrada entre desempenho, qualidade de tela, autonomia de bateria e câmeras, sem exigir um investimento elevado.</p>
+                <p>Equipado com o processador MediaTek Dimensity 7400-Ultra, o aparelho oferece desempenho suficiente para executar aplicativos, jogos e multitarefa com bastante fluidez. Sua tela AMOLED de 6,67 polegadas com resolução 1,5K e taxa de atualização de 120 Hz proporciona imagens nítidas, excelente contraste e ótima experiência para assistir vídeos, navegar na internet ou utilizar redes sociais.</p>
+                <p>Outro grande destaque é a bateria de 6.580 mAh, uma das maiores da categoria, garantindo autonomia para um dia inteiro de uso intenso e, em muitos casos, até dois dias de uso moderado. A câmera principal de 200 MP também chama atenção pela riqueza de detalhes nas fotos, oferecendo resultados muito satisfatórios em boas condições de iluminação.</p>
+                <p>De forma geral, o Redmi Note 15 Pro 5G é uma das melhores opções para quem busca o máximo retorno pelo dinheiro investido. Seu conjunto equilibrado, aliado à excelente bateria, boa tela e câmeras competentes, faz dele uma escolha muito interessante para estudantes, profissionais e usuários que desejam um smartphone completo para vários anos de uso.</p>
+
+                <h4>Pontos fortes</h4>
+                <ul>
+                    <li>✅ Tela AMOLED 1,5K de 120 Hz</li>
+                    <li>✅ Câmera principal de 200 MP</li>
+                    <li>✅ Bateria de 6.580 mAh</li>
+                    <li>✅ Carregamento rápido de 45 W</li>
+                    <li>✅ Excelente relação entre preço e recursos</li>
+                </ul>
+
+                <h4>Pontos fracos</h4>
+                <ul class="negativos">
+                    <li>❌ Não possui o mesmo desempenho dos modelos Poco</li>
+                    <li>❌ Sistema pode vir com aplicativos extras instalados</li>
+                </ul>
+
+                <h4>Indicado para:</h4>
+                <p class="indicado">💰 Ideal para quem quer gastar o mínimo possível e ainda ter uma super câmera de 200 MP e bateria gigante.</p>
+
+                <div class="preco">
+                    <span>Preço sujeito a alteração</span>
+                    <strong>🔥 Confira o valor atualizado</strong>
+                    <p class="aviso-preco">✔ Promoções podem estar disponíveis hoje.</p>
+                </div>
+
+                <a href="https://meli.la/2qR9gRN" target="_blank" rel="sponsored noopener noreferrer" class="botao " aria-label="Ver preço atualizado no Mercado Livre">🛒 Ver preço no Mercado Livre</a>
+                <p class="seguranca">🔒 Você será redirecionado para o site oficial do Mercado Livre.</p>
+            </div>
+        </article>

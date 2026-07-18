@@ -1,0 +1,184 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Os 5 Melhores Smartphones Custo-Benefício de 2026",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "Product",
+        "name": "Poco X8 Pro 512GB",
+        "image": "https://www.seudominio.com.br/imagens/pocox8pro.jpg",
+        "review": {
+          "@type": "Review",
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "9.8",
+            "bestRating": "10"
+          },
+          "author": {
+            "@type": "Organization",
+            "name": "Top 5 Tech Brasil"
+          }
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "9.8",
+          "bestRating": "10",
+          "ratingCount": "1"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "Product",
+        "name": "Poco X7 Pro 5G 12GB RAM",
+        "image": "https://www.seudominio.com.br/imagens/pox7pro.jpg",
+        "review": {
+          "@type": "Review",
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "9.6",
+            "bestRating": "10"
+          },
+          "author": {
+            "@type": "Organization",
+            "name": "Top 5 Tech Brasil"
+          }
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "9.6",
+          "bestRating": "10",
+          "ratingCount": "1"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "Product",
+        "name": "Samsung Galaxy A36 5G 256GB 8GB RAM",
+        "image": "https://www.seudominio.com.br/imagens/galaxya36.jpg",
+        "review": {
+          "@type": "Review",
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "9.4",
+            "bestRating": "10"
+          },
+          "author": {
+            "@type": "Organization",
+            "name": "Top 5 Tech Brasil"
+          }
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "9.4",
+          "bestRating": "10",
+          "ratingCount": "1"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "Product",
+        "name": "Motorola Edge 60 Fusion 5G",
+        "image": "https://www.seudominio.com.br/imagens/edge60fusion.jpg",
+        "review": {
+          "@type": "Review",
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "9.2",
+            "bestRating": "10"
+          },
+          "author": {
+            "@type": "Organization",
+            "name": "Top 5 Tech Brasil"
+          }
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "9.2",
+          "bestRating": "10",
+          "ratingCount": "1"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+        "@type": "Product",
+        "name": "Redmi Note 15 Pro 5G",
+        "image": "https://www.seudominio.com.br/imagens/note15pro.jpg",
+        "review": {
+          "@type": "Review",
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "9.3",
+            "bestRating": "10"
+          },
+          "author": {
+            "@type": "Organization",
+            "name": "Top 5 Tech Brasil"
+          }
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "9.3",
+          "bestRating": "10",
+          "ratingCount": "1"
+        }
+      }
+    }
+  ]
+}
+</script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Qual é o melhor smartphone da lista?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O Poco X8 Pro é a melhor escolha para quem busca o máximo desempenho. Ele possui um dos conjuntos mais potentes da categoria."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qual smartphone tem o melhor custo-benefício?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O Redmi Note 15 Pro é uma excelente opção para quem procura muitos recursos, boa câmera e bateria grande sem gastar tanto."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Samsung Galaxy A36 vale a pena?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. É uma ótima escolha para quem prefere a marca Samsung, valoriza atualizações e quer uma experiência de uso mais tradicional."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qual é o melhor celular para jogos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Os modelos Poco X8 Pro e Poco X7 Pro são os mais indicados para jogos devido ao desempenho dos seus processadores."
+      }
+    }
+  ]
+}
+</script>

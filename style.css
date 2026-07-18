@@ -1,0 +1,723 @@
+@charset "UTF-8";
+
+/* ==========================
+   RESET GERAL
+========================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #222;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    color: inherit;
+}
+
+/* Foco visível para navegação por teclado (acessibilidade) */
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 2px;
+}
+
+/* Respeita usuários que preferem menos animação */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+        animation: none !important;
+    }
+}
+
+/* ==========================
+   AVISO DE AFILIADO (TOPO)
+========================== */
+.aviso-topo {
+    background: #111827;
+    color: #e5e7eb;
+    text-align: center;
+    font-size: 0.8rem;
+    padding: 8px 15px;
+}
+
+.aviso-topo a {
+    color: #93c5fd;
+    text-decoration: underline;
+}
+
+/* ==========================
+   CABEÇALHO
+========================== */
+.topo {
+    background: linear-gradient(135deg, #111827, #2563eb);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.topo-conteudo {
+    max-width: 900px;
+    margin: auto;
+}
+
+.marca {
+    font-size: 1.2rem;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.topo h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.subtitulo {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: auto;
+}
+
+.atualizacao {
+    margin-top: 20px;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+/* ==========================
+   CONTEÚDO PRINCIPAL
+========================== */
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+section {
+    background-color: white;
+    margin: 40px 0;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
+
+.destaque {
+    background: #eef6ff;
+    border-left: 5px solid #2563eb;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.destaque h3 {
+    margin-bottom: 15px;
+}
+
+.destaque ul {
+    list-style: none;
+}
+
+.destaque li {
+    margin: 10px 0;
+}
+
+.introducao p {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+/* ==========================
+   ÍNDICE / ATALHOS DE NAVEGAÇÃO
+========================== */
+.indice {
+    background: #f8fafc;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 20px 25px;
+}
+
+.indice-titulo {
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #111827;
+}
+
+.indice ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.indice li a {
+    display: inline-block;
+    background: white;
+    border: 1px solid #dbe2ea;
+    border-radius: 20px;
+    padding: 6px 14px;
+    font-size: 0.9rem;
+    text-decoration: none;
+    color: #1e293b;
+    transition: 0.2s;
+}
+
+.indice li a:hover {
+    background: #2563eb;
+    color: white;
+    border-color: #2563eb;
+}
+
+/* ==========================
+   CRITÉRIOS
+========================== */
+.criterios-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.criterio {
+    background: #f8fafc;
+    padding: 25px;
+    text-align: center;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.criterio:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+.criterio span {
+    font-size: 2rem;
+}
+
+.criterio h3 {
+    margin: 15px 0;
+}
+
+/* ==========================
+   RANKING DOS PRODUTOS
+========================== */
+.ranking > h2 {
+    margin-bottom: 40px;
+}
+
+.produto {
+    position: relative;
+    border: 1px solid #e5e7eb;
+    border-radius: 18px;
+    padding: 30px;
+    margin-bottom: 35px;
+    background: #ffffff;
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    grid-template-areas:
+        "topo   topo"
+        "titulo titulo"
+        "nota   nota"
+        "imagem info";
+    column-gap: 35px;
+    row-gap: 10px;
+    align-items: start;
+    scroll-margin-top: 20px;
+    transition: box-shadow 0.3s;
+}
+
+.produto:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* topo do card: posição do ranking + etiqueta */
+.topo-card {
+    grid-area: topo;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 5px;
+}
+
+.posicao {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #1e293b;
+}
+
+.etiqueta {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.potente { background: #dc2626; }
+.alternativa { background: #2563eb; }
+.vendido { background: #16a34a; }
+.opcao { background: #9333ea; }
+.custo { background: #f59e0b; }
+
+/* Títulos */
+.pontos-fortes h4,
+.pontos-fracos h4{
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-align: center;
+    margin: 18px 0 12px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #e5e7eb;
+}
+
+/* Título Pontos Fortes */
+.pontos-fortes h4{
+    color: #15803d;
+}
+
+/* Título Pontos Fracos */
+.pontos-fracos h4{
+    color: #dc2626;
+}
+
+/* Lista */
+.pontos-fortes ul,
+.pontos-fracos ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Itens */
+.pontos-fortes li,
+.pontos-fracos li{
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 0px;
+}
+
+.pontos-fortes li{
+    background: #f0fdf4;
+    border-left: 4px solid #22c55e;
+    padding: 10px 12px;
+    border-radius: 8px;
+}
+
+.pontos-fracos li{
+    background: #fef2f2;
+    border-left: 4px solid #ef4444;
+    padding: 10px 12px;
+    border-radius: 8px;
+}
+
+/* título do produto */
+.produto h3 {
+    grid-area: titulo;
+    text-align: center;
+    font-size: 1.7rem;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: #111827;
+}
+
+/* nota / estrelas */
+.nota {
+    grid-area: nota;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 10px;
+    font-size: 1.1rem;
+}
+
+.estrelas {
+    font-size: 1.3rem;
+    letter-spacing: 2px;
+    color: #f59e0b;
+}
+
+/* bloco imagem + CTA: fica "grudado" (sticky) enquanto o texto ao lado rola,
+   preenchendo o espaço que sobraria vazio numa coluna mais curta que a outra */
+.produto-media {
+    grid-area: imagem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    position: sticky;
+    top: 20px;
+    align-self: start;
+}
+
+.produto img {
+    display: block;
+    margin: 10px auto 0;
+    width: 240px;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    transition: 0.3s;
+    filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.18));
+}
+
+.cta-topo {
+    width: 100%;
+    text-align: center;
+}
+
+.cta-topo .botao {
+    width: 100%;
+    padding: 12px 18px;
+    font-size: 0.95rem;
+}
+
+/* informações (texto, prós, contras) */
+.informacoes {
+    grid-area: info;
+}
+
+.informacoes h4 {
+    font-size: 1.2rem;
+    margin: 20px 0 10px;
+    color: #1f2937;
+}
+
+.informacoes p {
+    margin-bottom: 15px;
+}
+
+.informacoes ul {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+.informacoes li {
+    margin-bottom: 8px;
+}
+
+.negativos li {
+    color: #b91c1c;
+}
+
+.indicado {
+    background: #eff6ff;
+    padding: 15px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+/* preço (versão única, sem duplicidade) */
+.preco {
+    background: #f8fafc;
+    border-left: 5px solid #16a34a;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+.preco span {
+    display: block;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.preco strong {
+    display: block;
+    color: #16a34a;
+    font-size: 1.6rem;
+    margin: 8px 0;
+}
+
+.aviso-preco {
+    color: #555;
+    font-size: 0.9rem;
+}
+
+.seguranca {
+    text-align: center;
+    font-size: 0.85rem;
+    color: #666;
+    margin-top: 12px;
+}
+
+/* botão */
+.botao {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+    text-align: center;
+}
+
+.botao:hover {
+    background: #1d4ed8;
+    transform: scale(1.05);
+}
+
+/* ==========================
+   TABELA COMPARATIVA
+========================== */
+.comparativo {
+    overflow: hidden;
+}
+
+.texto-central {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.tabela-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 760px;
+}
+
+th {
+    background: #111827;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+tr:hover {
+    background: #f8fafc;
+}
+
+.botao-tabela {
+    padding: 8px 16px;
+    font-size: 0.85rem;
+    white-space: nowrap;
+}
+
+/* ==========================
+   QUAL ESCOLHER
+========================== */
+.recomendacoes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.recomendacoes div {
+    background: #f8fafc;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.recomendacoes h3 {
+    margin-bottom: 15px;
+    color: #2563eb;
+}
+
+/* ==========================
+   FAQ
+========================== */
+.pergunta {
+    background: #f8fafc;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+}
+
+.pergunta h3 {
+    margin-bottom: 10px;
+    color: #111827;
+}
+
+/* ==========================
+   CONCLUSÃO
+========================== */
+.conclusao p {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+/* ==========================
+   AVISO AFILIADO (RODAPÉ DO CONTEÚDO)
+========================== */
+.aviso-afiliado {
+    background: #fff7ed;
+    border-left: 5px solid #f59e0b;
+}
+
+.aviso-afiliado p {
+    font-size: 0.95rem;
+}
+
+/* ==========================
+   RODAPÉ
+========================== */
+.rodape {
+    background: #111827;
+    color: white;
+    text-align: center;
+    padding: 30px 20px 90px;
+}
+
+.rodape p {
+    margin: 5px;
+}
+
+/* ==========================
+   BARRA CTA FIXA (MOBILE)
+========================== */
+.cta-sticky {
+    display: none;
+}
+
+@media (max-width: 600px) {
+    .cta-sticky {
+        display: flex;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 50;
+        background: white;
+        padding: 10px 15px;
+        box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.15);
+    }
+
+    .cta-sticky .botao {
+        width: 100%;
+        padding: 12px;
+        font-size: 0.95rem;
+    }
+}
+
+/* ==========================
+   TABLETS
+========================== */
+@media (max-width: 900px) {
+    .topo h1 {
+        font-size: 2rem;
+    }
+
+    .criterios-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .produto {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "topo"
+            "titulo"
+            "nota"
+            "imagem"
+            "info";
+        text-align: center;
+    }
+
+    .produto-media {
+        position: static;
+    }
+
+    .produto img {
+        margin: 20px auto;
+        width: 220px;
+    }
+
+    .informacoes ul {
+        text-align: left;
+    }
+
+    .recomendacoes {
+        grid-template-columns: 1fr;
+    }
+
+    .indice ul {
+        justify-content: center;
+    }
+}
+
+/* ==========================
+   CELULARES
+========================== */
+@media (max-width: 600px) {
+    body {
+        font-size: 15px;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    section {
+        padding: 20px;
+        margin: 25px 0;
+    }
+
+    .topo {
+        padding: 35px 15px;
+    }
+
+    .topo h1 {
+        font-size: 1.7rem;
+    }
+
+    .subtitulo {
+        font-size: 1rem;
+    }
+
+    .criterios-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .produto {
+        padding: 20px;
+    }
+
+    .produto h3 {
+        font-size: 1.4rem;
+    }
+
+    .produto img {
+        width: 180px;
+    }
+
+    .botao {
+        width: 100%;
+    }
+
+    table {
+        width: 100%;
+    }
+}

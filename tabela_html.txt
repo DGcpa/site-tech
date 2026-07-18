@@ -1,0 +1,40 @@
+                <tr>
+                    <td>Poco X8 Pro</td>
+                    <td>⭐⭐⭐⭐⭐</td>
+                    <td>⭐⭐⭐⭐☆</td>
+                    <td>⭐⭐⭐⭐⭐</td>
+                    <td>Jogos e alto desempenho</td>
+                    <td><a href="https://meli.la/2n6qkMY" target="_blank" rel="sponsored noopener noreferrer" class="botao botao-tabela" aria-label="Ver preço atualizado no Mercado Livre">Ver oferta</a></td>
+                </tr>
+                <tr>
+                    <td>Poco X7 Pro</td>
+                    <td>⭐⭐⭐⭐⭐</td>
+                    <td>⭐⭐⭐⭐☆</td>
+                    <td>⭐⭐⭐⭐⭐</td>
+                    <td>Desempenho premium</td>
+                    <td><a href="https://meli.la/1jCrAnY" target="_blank" rel="sponsored noopener noreferrer" class="botao botao-tabela" aria-label="Ver preço atualizado no Mercado Livre">Ver oferta</a></td>
+                </tr>
+                <tr>
+                    <td>Galaxy A36 5G</td>
+                    <td>⭐⭐⭐⭐☆</td>
+                    <td>⭐⭐⭐⭐⭐</td>
+                    <td>⭐⭐⭐⭐☆</td>
+                    <td>Uso diário e câmera</td>
+                    <td><a href="https://meli.la/1t79HDr" target="_blank" rel="sponsored noopener noreferrer" class="botao botao-tabela" aria-label="Ver preço atualizado no Mercado Livre">Ver oferta</a></td>
+                </tr>
+                <tr>
+                    <td>Edge 60 Fusion</td>
+                    <td>⭐⭐⭐⭐☆</td>
+                    <td>⭐⭐⭐⭐☆</td>
+                    <td>⭐⭐⭐⭐☆</td>
+                    <td>Equilíbrio geral</td>
+                    <td><a href="https://meli.la/2eu3bb8" target="_blank" rel="sponsored noopener noreferrer" class="botao botao-tabela" aria-label="Ver preço atualizado no Mercado Livre">Ver oferta</a></td>
+                </tr>
+                <tr>
+                    <td>Redmi Note 15 Pro</td>
+                    <td>⭐⭐⭐⭐☆</td>
+                    <td>⭐⭐⭐⭐⭐</td>
+                    <td>⭐⭐⭐⭐⭐</td>
+                    <td>Melhor custo-benefício</td>
+                    <td><a href="https://meli.la/2qR9gRN" target="_blank" rel="sponsored noopener noreferrer" class="botao botao-tabela" aria-label="Ver preço atualizado no Mercado Livre">Ver oferta</a></td>
+                </tr>
